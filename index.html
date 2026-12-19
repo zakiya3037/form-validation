@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Form Validation</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <section class="form-card">
+
+            <div class="form-header">
+                <span class="eyebrow">WELCOME</span>
+                <h1>Create your account</h1>
+                <p>Fill in your details to get started.</p>
+            </div>
+
+            <form id="signup-form" novalidate>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                        aria-describedby="email-error"
+                    >
+
+                    <span class="error" id="email-error"></span>
+                </div>
+
+                <!-- Country -->
+                <div class="form-group">
+                    <label for="country">Country</label>
+
+                    <select
+                        id="country"
+                        name="country"
+                        required
+                        aria-describedby="country-error"
+                    >
+                        <option value="">Select your country</option>
+                        <option value="india">India</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="germany">Germany</option>
+                    </select>
+
+                    <span class="error" id="country-error"></span>
+                </div>
+
+                <!-- Postal Code -->
+                <div class="form-group">
+                    <label for="postal-code">Postal code</label>
+
+                    <input
+                        type="text"
+                        id="postal-code"
+                        name="postal-code"
+                        placeholder="Enter your postal code"
+                        autocomplete="postal-code"
+                        required
+                        aria-describedby="postal-error"
+                    >
+
+                    <span class="error" id="postal-error"></span>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        required
+                        aria-describedby="password-error"
+                    >
+
+                    <span class="hint">
+                        At least 8 characters, including uppercase,
+                        lowercase and a number.
+                    </span>
+
+                    <span class="error" id="password-error"></span>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label for="confirm-password">Confirm password</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Enter your password again"
+                        autocomplete="new-password"
+                        required
+                        aria-describedby="confirm-password-error"
+                    >
+
+                    <span class="error" id="confirm-password-error"></span>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="submit-btn">
+                    Create Account
+                    <span aria-hidden="true">→</span>
+                </button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+
+            <p class="footer-text">
+                Your information is only used for this demo.
+            </p>
+
+        </section>
+
+    </main>
+</body>
+</html>
